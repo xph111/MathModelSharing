@@ -10,6 +10,7 @@
 | 数模比赛启动、选题、读题、建模总纲、协作与求解 | [mathmodel-contest](.agents/skills/mathmodel-contest/SKILL.md) |
 | 选图、重画、科研配色、多面板和图注 | [mathmodel-figure-workflow](.agents/skills/mathmodel-figure-workflow/SKILL.md)，执行画图时按需参考 [scientific-visualization](.agents/skills/scientific-visualization/SKILL.md) |
 | 效应量、假设检验、置信区间与统计诊断 | [statistical-analysis](.agents/skills/statistical-analysis/SKILL.md) |
+| 科研 Skill、文件计划、查文献、英文论文起草与润色 | [mathmodel-research-companion](.agents/skills/mathmodel-research-companion/SKILL.md) |
 | 模型结果独立复核、复现、论文交付自查 | [mathmodel-review-repro](.agents/skills/mathmodel-review-repro/SKILL.md) |
 
 写入 `shared_files/` 时按类归档，更新 [清单](shared_files/MANIFEST.md) 与 [流水账](shared_files/SYNC_LOG.md)。下次比赛从 [通用工具箱](shared_files/06_agent_workflows/general/README.md) 开始；只有需要参考已完成案例时再看 APMCM 2026 C 题。

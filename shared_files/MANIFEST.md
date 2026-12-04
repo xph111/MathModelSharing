@@ -41,6 +41,7 @@
 | `06_agent_workflows/general/PROMPTS.md` | 通用数模 | Dot | Markdown | 通用总纲、出图与审查提示词 | 无赛事绑定 |
 | `06_agent_workflows/general/VISUALIZATION.md` | 通用数模 | Dot | Markdown | 按题型设计科研图 | 无赛事绑定 |
 | `06_agent_workflows/general/UPSTREAM.md` | 通用数模 | Dot | Markdown | 外部技能版本、许可与依赖 | 无赛事绑定 |
+| `06_agent_workflows/general/RESEARCH_SKILLS.md` | 通用数模 | Dot | Markdown | 科研技能、论文润色、图表导航 | 无赛事绑定 |
 
 ---
 

@@ -17,6 +17,7 @@
 | 需要实际绘图、色板或导出工具 | [scientific-visualization](../../../.agents/skills/scientific-visualization/SKILL.md) |
 | 统计检验、假设和区间 | [statistical-analysis](../../../.agents/skills/statistical-analysis/SKILL.md) |
 | 独立评审与复现 | [mathmodel-review-repro](../../../.agents/skills/mathmodel-review-repro/SKILL.md) |
+| 文献调研、文件计划、起草与润色 | [mathmodel-research-companion](../../../.agents/skills/mathmodel-research-companion/SKILL.md) + [科研 Skill 导航](RESEARCH_SKILLS.md) |
 | 不支持原生 Skill 的平台 | [通用可复制提示词](PROMPTS.md) |
 
 [第三方技能版本与许可](UPSTREAM.md) · [2026 亚太 C 题示例](../apmcm-2026-c/README.md)
