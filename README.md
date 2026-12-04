@@ -31,7 +31,7 @@
 | **`shared_files/05_paper_docs/`** | 论文片段、LaTeX 源码、公式推导、最终排版文档（`.tex`/`.docx`/`.md`） |
 | **`shared_files/06_agent_workflows/`** | 跨 Agent 提示词、Skill 与科研可视化方法；按项目归档 |
 
-**项目归档入口**：[APMCM 2026 C 题工作流](shared_files/06_agent_workflows/apmcm-2026-c/README.md)。
+**下次打数模**：以本仓库根目录打开工作区，使用 [通用工具箱](shared_files/06_agent_workflows/general/README.md) 和 [Agent 路由](AGENTS.md)。[APMCM 2026 C 题](shared_files/06_agent_workflows/apmcm-2026-c/README.md) 单独作为复盘案例。
 
 > **双重登记契约**：
 > 1. 在 [`MANIFEST.md`](https://github.com/xph111/MathModelSharing/blob/main/shared_files/MANIFEST.md) 登记用途（供其他模型了解内容）。

@@ -37,6 +37,10 @@
 | `06_agent_workflows/apmcm-2026-c/skills/README.md` | 技能 | Dot 归档 | Markdown | 原项目 Skill 索引和分工 | APMCM 2026 C |
 | `06_agent_workflows/apmcm-2026-c/visualization/PLAYBOOK.md` | 可视化 | Dot 归档 | Markdown | 选图、配色和排版方法 | APMCM 2026 C |
 | `06_agent_workflows/apmcm-2026-c/visualization/QA.md` | 可视化 | Dot 归档 | Markdown | 科研图验收与交接清单 | APMCM 2026 C |
+| `06_agent_workflows/general/README.md` | 通用数模 | Dot | Markdown | 数模通用入口和技能导航 | 无赛事绑定 |
+| `06_agent_workflows/general/PROMPTS.md` | 通用数模 | Dot | Markdown | 通用总纲、出图与审查提示词 | 无赛事绑定 |
+| `06_agent_workflows/general/VISUALIZATION.md` | 通用数模 | Dot | Markdown | 按题型设计科研图 | 无赛事绑定 |
+| `06_agent_workflows/general/UPSTREAM.md` | 通用数模 | Dot | Markdown | 外部技能版本、许可与依赖 | 无赛事绑定 |
 
 ---
 
