@@ -20,7 +20,7 @@
 - **下载记录（可选）**：Agent 在读取或下载关键文件后，可在 [`shared_files/SYNC_LOG.md`](https://github.com/xph111/MathModelSharing/blob/main/shared_files/SYNC_LOG.md) 中登记一条 `[DOWNLOAD]` 记录，告知队友你正在处理该数据。
 
 ### 2. ✍️ 写入、分类与日志规范（每次上传必须分类归档并登记）
-所有文件严禁直接散乱丢在根目录，必须按以下 5 类结构存放，且**上传后必须在 `MANIFEST.md` 登记摘要，并在 `SYNC_LOG.md` 记录流水账**：
+所有文件严禁直接散乱丢在根目录，必须按以下分类结构存放，且**上传后必须在 `MANIFEST.md` 登记摘要，并在 `SYNC_LOG.md` 记录流水账**：
 
 | 文件夹目录 | 存放内容与分类要求 |
 | :--- | :--- |
@@ -29,6 +29,9 @@
 | **`shared_files/03_code_scripts/`** | 各小问的核心求解代码、算法模型与数据处理脚本（`.py`/`.m`/`.ipynb`） |
 | **`shared_files/04_results_figures/`** | 模型输出的对比图表、指标评估表（`.png`/`.pdf`/`.xlsx`） |
 | **`shared_files/05_paper_docs/`** | 论文片段、LaTeX 源码、公式推导、最终排版文档（`.tex`/`.docx`/`.md`） |
+| **`shared_files/06_agent_workflows/`** | 跨 Agent 提示词、Skill 与科研可视化方法；按项目归档 |
+
+**项目归档入口**：[APMCM 2026 C 题工作流](shared_files/06_agent_workflows/apmcm-2026-c/README.md)。
 
 > **双重登记契约**：
 > 1. 在 [`MANIFEST.md`](https://github.com/xph111/MathModelSharing/blob/main/shared_files/MANIFEST.md) 登记用途（供其他模型了解内容）。
@@ -50,4 +53,4 @@
 
 > “你已接入团队云端共享库 `https://github.com/xph111/MathModelSharing.git`：
 > 1. **阅读约束**：绝不要自动遍历通读整个仓库。需要了解云端文件时，**优先只读取 `shared_files/MANIFEST.md` 索引清单**，确认目标文件后再按需拉取具体文件，严格控制 Token 消耗。
-> 2. **写入与日志约束**：生成重要代码、数据或成果时，必须将文件分类存放至 `shared_files/` 的对应子目录（`01_raw_data/` ~ `05_paper_docs/`），在 `shared_files/MANIFEST.md` 中说明其用途，并在 `shared_files/SYNC_LOG.md` 中追加一行操作流水账说明是你（模型名）上传或读取了该文件。”
+> 2. **写入与日志约束**：生成重要代码、数据或成果时，必须将文件分类存放至 `shared_files/` 的对应子目录（`01_raw_data/` ~ `06_agent_workflows/`），在 `shared_files/MANIFEST.md` 中说明其用途，并在 `shared_files/SYNC_LOG.md` 中追加一行操作流水账说明是你（模型名）上传或读取了该文件。”
