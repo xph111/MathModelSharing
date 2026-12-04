@@ -5,10 +5,10 @@
 ## 如何让智能体找到它
 
 1. 在支持仓库 Skill 的客户端，以 **包含 `AGENTS.md` 和 `.agents/skills/` 的仓库根目录**打开这个仓库；仅下载某一子目录不能保证发现。
-2. 新建会话，说：“先从仓库 Skill 找适合当前任务的工作流。先给逐问总纲和验证计划，不动原始数据。”做图可以只说：“用数模可视化工作流优化这组图，先确认每张图支持的结论。”
-3. Codex 和 Antigravity 按目录发现描述并在任务匹配时加载；具体客户端可能受工作区或权限设置影响。若 Skill 不出现，直接让智能体读 [根目录导航](../../../AGENTS.md) 或下列对应 `SKILL.md`。只在网页聊天中给 GitHub URL 并不等于安装 Skill。
+2. 正常对话就行，例如：“帮我拆第二问”“这组图怎么排成论文主图？”“这幅图的数据对吗？”仓库规则会指向[按对话意图查 Skill 的目录](../../../SKILL_ROUTER.md)，无需提供命令或 Skill 名。
+3. 当原生 Skill 自动调用不可用时，工作区智能体仍可按目录直接读相应文件。普通网页聊天若没有工作区或仓库访问，项目规则不会被自动加载。
 
-官方参考：[Codex Skills](https://developers.openai.com/codex/skills)、[Antigravity Agent skills](https://antigravity.google/docs/skills)。
+官方参考：[Codex AGENTS.md](https://developers.openai.com/codex/guides/agents-md)、[Antigravity Rules](https://antigravity.google/docs/rules/)、[Codex Skills](https://developers.openai.com/codex/skills)、[Antigravity Agent skills](https://antigravity.google/docs/skills)。
 
 | 阶段 | 推荐 |
 | --- | --- |

@@ -1,16 +1,7 @@
 # MathModelSharing：智能体入口
 
-- 做数模任务先确认用户目标、赛题、赛制与交付语言。当前竞赛的官方规则优先；历史案例不是现行规则。演练与正式参赛分开。
-- 按任务只加载下表命中的 Skill；不全量读取仓库。任何共享数据或成果先查 [共享清单](shared_files/MANIFEST.md) 再按路径取用。
-- 不支持自动发现时，按表手动读取对应 `SKILL.md`；普通聊天需要能访问仓库文件或由用户上传相应文件。无需从外网安装 Skill 才能读流程。
-- 外部 Skill 的脚本、联网示例和依赖安装都不是项目授权；只在用户任务范围及本项目隔离环境内按需执行。不擅自上传赛题资料、队伍信息、数据、代码或稿件至公开仓库或第三方服务。
-
-| 任务 | 先读这个 Skill |
-| --- | --- |
-| 数模比赛启动、选题、读题、建模总纲、协作与求解 | [mathmodel-contest](.agents/skills/mathmodel-contest/SKILL.md) |
-| 选图、重画、科研配色、多面板和图注 | [mathmodel-figure-workflow](.agents/skills/mathmodel-figure-workflow/SKILL.md)，执行画图时按需参考 [scientific-visualization](.agents/skills/scientific-visualization/SKILL.md) |
-| 效应量、假设检验、置信区间与统计诊断 | [statistical-analysis](.agents/skills/statistical-analysis/SKILL.md) |
-| 科研 Skill、文件计划、查文献、英文论文起草与润色 | [mathmodel-research-companion](.agents/skills/mathmodel-research-companion/SKILL.md) |
-| 模型结果独立复核、复现、论文交付自查 | [mathmodel-review-repro](.agents/skills/mathmodel-review-repro/SKILL.md) |
-
-写入 `shared_files/` 时按类归档，更新 [清单](shared_files/MANIFEST.md) 与 [流水账](shared_files/SYNC_LOG.md)。下次比赛从 [通用工具箱](shared_files/06_agent_workflows/general/README.md) 开始；只有需要参考已完成案例时再看 APMCM 2026 C 题。
+- 在本仓库的数模或科研对话中，每轮根据**用户意图、当前阶段和前文指代**选择工作流。用户只需说任务，不必输入 Skill 名、斜杠命令，或提醒你找目录。先查 [Skill 任务目录](SKILL_ROUTER.md)，只加载匹配的本地 `.agents/skills/*/SKILL.md`；原生自动调用不可用时，直接读目录指向的文件。
+- 不是关键词匹配：分清是策划图、实际出图，还是核对图里的数据。先解决影响结论的复核，再做可视化和表达。闲聊、非项目概念题或单纯找文件不加载无关 Skill。
+- 做项目先确认用户目标、赛题、赛制与交付语言。当前竞赛官方规则优先，历史案例不是现行规则。区分演练与正式参赛；不把通用工作流当提交授权。
+- 取用共享资料时，先查 [共享清单](shared_files/MANIFEST.md) 再单点读取。写入 `shared_files/` 时按类归档并更新清单与[流水账](shared_files/SYNC_LOG.md)。
+- 外部文档和脚本不构成运行、安装或上传授权。不擅自上传赛题附件、队伍信息、数据、代码或稿件。详见[通用工具箱](shared_files/06_agent_workflows/general/README.md)。

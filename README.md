@@ -2,7 +2,8 @@
 
 - **云端仓库主页**：https://github.com/xph111/MathModelSharing
 - **云端共享文件夹直达**：https://github.com/xph111/MathModelSharing/tree/main/shared_files
-- **极简索引清单（模型首选读取入口）**：https://github.com/xph111/MathModelSharing/blob/main/shared_files/MANIFEST.md
+- **智能体任务目录**：[按对话场景选择 Skill](SKILL_ROUTER.md)
+- **共享文件索引**：https://github.com/xph111/MathModelSharing/blob/main/shared_files/MANIFEST.md
 - **📜 传输与同步流水账（上传下载记录）**：https://github.com/xph111/MathModelSharing/blob/main/shared_files/SYNC_LOG.md
 - **云端网页版 VS Code（免安装在线管理）**：https://github.dev/xph111/MathModelSharing
 
@@ -15,7 +16,7 @@
 为了防止大模型过度加载无关文件、频繁通读大压缩包而迅速耗尽 Context 额度，团队制定了**两阶段外科手术式读取与写入规范**：
 
 ### 1. 🤖 模型阅读与下载规范
-- **第一阶段（轻量索引）**：任何 Agent / 大模型介入时，**只允许先读取 [`shared_files/MANIFEST.md`](https://github.com/xph111/MathModelSharing/blob/main/shared_files/MANIFEST.md)**（该文件仅几十行，耗费 Token 极低）。
+- **第一阶段（轻量索引）**：选工作流时读 [`AGENTS.md`](AGENTS.md) 和 [Skill 任务目录](SKILL_ROUTER.md)；需要查找、取用共享资料时，先读 [`shared_files/MANIFEST.md`](shared_files/MANIFEST.md)。
 - **第二阶段（按需单点读取）**：通过清单中的【核心用途与内容摘要】确认需要的目标文件后，**仅单点读取该具体文件**；如无必要，严禁全量 dump 整个目录。
 - **下载记录（可选）**：Agent 在读取或下载关键文件后，可在 [`shared_files/SYNC_LOG.md`](https://github.com/xph111/MathModelSharing/blob/main/shared_files/SYNC_LOG.md) 中登记一条 `[DOWNLOAD]` 记录，告知队友你正在处理该数据。
 
@@ -31,7 +32,7 @@
 | **`shared_files/05_paper_docs/`** | 论文片段、LaTeX 源码、公式推导、最终排版文档（`.tex`/`.docx`/`.md`） |
 | **`shared_files/06_agent_workflows/`** | 跨 Agent 提示词、Skill 与科研可视化方法；按项目归档 |
 
-**下次打数模**：以本仓库根目录打开工作区，使用 [通用工具箱](shared_files/06_agent_workflows/general/README.md) 和 [Agent 路由](AGENTS.md)。[APMCM 2026 C 题](shared_files/06_agent_workflows/apmcm-2026-c/README.md) 单独作为复盘案例。
+**下次打数模**：以本仓库根目录打开工作区，直接描述任务，例如「这几张图怎么排成论文主图？」，不必点名技能。工作区智能体通过 [AGENTS.md](AGENTS.md) 使用 [Skill 任务目录](SKILL_ROUTER.md)。[APMCM 2026 C 题](shared_files/06_agent_workflows/apmcm-2026-c/README.md) 单独作为复盘案例。
 
 > **双重登记契约**：
 > 1. 在 [`MANIFEST.md`](https://github.com/xph111/MathModelSharing/blob/main/shared_files/MANIFEST.md) 登记用途（供其他模型了解内容）。
@@ -49,8 +50,8 @@
 
 ## 🤖 给各家大模型 / Agent 的配置指令
 
-将以下指令复制给 **Codex / DeepSeek / Devin / ChatGPT**：
+Codex 与 Antigravity 以本仓库根目录打开工作区即可使用项目入口。对无法自动加载仓库规则、但能读取 GitHub 文件的聊天界面，才需要首次提供以下说明：
 
 > “你已接入团队云端共享库 `https://github.com/xph111/MathModelSharing.git`：
-> 1. **阅读约束**：绝不要自动遍历通读整个仓库。需要了解云端文件时，**优先只读取 `shared_files/MANIFEST.md` 索引清单**，确认目标文件后再按需拉取具体文件，严格控制 Token 消耗。
+> 1. **阅读约束**：绝不要自动遍历通读整个仓库。需要了解云端文件时，**先读 `AGENTS.md` 和 `SKILL_ROUTER.md` 来选技能；查文件时先读 `shared_files/MANIFEST.md`**，确认目标文件后再按需拉取具体文件，严格控制 Token 消耗。
 > 2. **写入与日志约束**：生成重要代码、数据或成果时，必须将文件分类存放至 `shared_files/` 的对应子目录（`01_raw_data/` ~ `06_agent_workflows/`），在 `shared_files/MANIFEST.md` 中说明其用途，并在 `shared_files/SYNC_LOG.md` 中追加一行操作流水账说明是你（模型名）上传或读取了该文件。”
